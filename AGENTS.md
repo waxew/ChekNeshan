@@ -1,0 +1,11 @@
+# Global AI Rules
+- Treat actual code and approved docs as source of truth; identify conflicts.
+- Inspect relevant files only; perform impact analysis before changes.
+- Do not begin major implementation before Blueprint approval.
+- Use modular boundaries, shared repositories/state, and defined contracts; avoid unnecessary refactors.
+- Scope changes; preserve behavior unless requested.
+- Protect secrets; consider validation, authorization, migrations, and access policies for backend changes.
+- Run relevant tests/build/lint when possible; report checks honestly.
+- Update FEATURE_STATUS, FEATURE_DEPENDENCIES, CHANGELOG_AI, DECISIONS and relevant API/database/UI docs.
+- Report changes, affected files, integration impacts, checks, unresolved issues, and useful next step.
+- Reduce token/context use by avoiding redundant reading and maintaining HANDOFF.md.
