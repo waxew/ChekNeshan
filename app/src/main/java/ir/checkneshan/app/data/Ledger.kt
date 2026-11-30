@@ -297,5 +297,6 @@ fun average(rows: List<AverageRow>): Pair<Long, BigInteger> {
         acc + BigInteger.valueOf(row.amount) * BigInteger.valueOf(row.day - base)
     }
     val (days, remainder) = weighted.divideAndRemainder(sum)
-    return (base + days.longValueExact() + if (remainder.shiftLeft(1) >= sum) 1L else 0L) to sum
+    // The weighted offset lies between zero and the largest input date offset.
+    return (base + days.toLong() + if (remainder.shiftLeft(1) >= sum) 1L else 0L) to sum
 }
